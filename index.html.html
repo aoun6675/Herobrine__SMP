@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Herobrine SMP 4 | Support Server</title>
+    <style>
+        body {
+            font-family: 'Poppins', sans-serif;
+            background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+            color: white;
+            text-align: center;
+            padding: 30px;
+        }
+
+        h1 {
+            font-size: 2.5rem;
+            margin-bottom: 10px;
+        }
+
+        p {
+            opacity: 0.9;
+        }
+
+        .server-ip {
+            background: #1b2838;
+            padding: 10px 20px;
+            border-radius: 10px;
+            display: inline-block;
+            margin: 15px 0;
+            font-weight: bold;
+        }
+
+        .donate-box {
+            background: rgba(255, 255, 255, 0.1);
+            border-radius: 15px;
+            padding: 25px;
+            width: 320px;
+            margin: 40px auto;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+        }
+
+        button {
+            background: #ffcc00;
+            color: #000;
+            border: none;
+            padding: 12px 25px;
+            border-radius: 8px;
+            cursor: pointer;
+            transition: background 0.3s;
+            font-weight: bold;
+        }
+
+        button:hover {
+            background: #ffaa00;
+        }
+
+        .payment-info {
+            margin-top: 25px;
+            background: rgba(255, 255, 255, 0.08);
+            padding: 20px;
+            border-radius: 12px;
+        }
+
+        .highlight {
+            color: #ffcc00;
+            font-weight: bold;
+        }
+
+        .thanks {
+            margin-top: 25px;
+            font-size: 1.2rem;
+            color: #00ff99;
+            font-weight: bold;
+        }
+    </style>
+</head>
+
+<body>
+    <h1>Herobrine SMP 4</h1>
+    <p>❤️ Help support our Aternos server and keep it online for everyone!</p>
+    <div class="server-ip">Server IP: Herobrine_SMP_4.aternos.me:25975</div>
+
+    <div class="donate-box">
+        <h2>Support the Server</h2>
+        <p>To help keep the server online, please donate exactly:</p>
+        <h3 class="highlight">564 Rupees</h3>
+        <button onclick="showPayment()">Pay Now</button>
+    </div>
+
+    <div class="payment-info" id="payment-box" style="display:none;">
+        <h2>Send Your Payment</h2>
+        <p>📱 <span class="highlight">JazzCash / Easypaisa Number:</span> 03005702588</p>
+        <p>💰 <span class="highlight">Amount:</span> 564 PKR</p>
+        <div class="thanks">✅ Thank you for supporting Herobrine SMP 4 ❤️</div>
+    </div>
+
+    <script>
+        function showPayment() {
+            document.getElementById('payment-box').style.display = 'block';
+            window.scrollTo({ top: document.body.scrollHeight, behavior: 'smooth' });
+        }
+    </script>
+</body>
+
+</html>
